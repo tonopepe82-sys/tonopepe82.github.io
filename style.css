@@ -1,0 +1,103 @@
+
+h1{
+     font-family: "Nunito Sans", sans-serif; 
+     font-weight: 100;
+
+}
+h2{
+    font-weight: 100;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Nunito Sans", sans-serif;
+    font-family: "Nunito Sans", sans-serif;
+     font-weight: 00;
+}
+
+body{
+    background:#fffefe;
+    
+}
+
+/* HEADER */
+
+header{
+    background:#071529c1;
+    color:white;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    padding:80px;
+    background:linear-gradient(120deg,#3d97be,#383650);
+    color:white;
+}
+
+.hero button{
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    background:white;
+    color:#0077ff;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* TARJETAS */
+
+.contenedor{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:50px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    width:250px;
+    border-radius:10px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+/* FOOTER */
+
+footer{
+    background:#090c37;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+.control{
+    width: 250px;
+    padding: 10px;
+}
+
+.boton{
+    width: 100px;
+    padding: 10px;
+}
